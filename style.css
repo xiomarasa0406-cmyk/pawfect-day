@@ -1,0 +1,98 @@
+
+/* Overall website design */
+body {
+    background-color: #fff5eb;
+    font-family: Arial, sans-serif;
+    color: #795548;
+    margin: 0;
+    text-align: center;
+}
+
+/* Website header */
+header {
+    background-color: #f4c2c2;
+    padding: 20px;
+}
+
+/* Welcome section */
+main {
+    background-color: white;
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+/* Welcome title */
+h2 {
+    font-size: 32px;
+}
+
+/* Get Started button */
+button {
+    background-color: #b97c83;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 15px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #965e65;
+}
+
+/* Website footer */
+footer {
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* Design each activity box */
+.checklist p {
+    background-color: #fce8e8;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+/* Make the checkboxes pink and larger */
+.activity {
+    accent-color: #b97c83;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+/* Make the progress percentage stand out */
+#progressText {
+    font-size: 35px;
+    font-weight: bold;
+    color: #b97c83;
+}
+
+/* Design the Home link */
+header a {
+    color: #795548;
+    font-weight: bold;
+    text-decoration: none;
+}
+/* Background of the progress bar */
+.progress-container {
+    background-color: #fce8e8;
+    height: 20px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+/* Pink progress bar */
+#progressBar {
+    background-color: #b97c83;
+    height: 100%;
+    width: 0%;
+    border-radius: 20px;
+    transition: 0.3s;
+}
