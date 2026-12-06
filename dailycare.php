@@ -52,7 +52,7 @@
         <!-- Daily progress -->
         <h3>Today's Progress</h3>
         <p id="progressText">0%</p>
-        <!-- Daily progress bar -->
+        <!-- Daily progress bar from 0 to 100 -->
 <div class="progress-container">
     <div id="progressBar"></div>
 </div>

@@ -1,5 +1,4 @@
 
-/* Overall website design */
 body {
     background-color: #fff5eb;
     font-family: Arial, sans-serif;
@@ -50,7 +49,7 @@ footer {
     font-size: 14px;
 }
 
-/* Design each activity box */
+/* Design each box */
 .checklist p {
     background-color: #fce8e8;
     padding: 15px;
@@ -58,7 +57,7 @@ footer {
     text-align: left;
 }
 
-/* Make the checkboxes pink and larger */
+
 .activity {
     accent-color: #b97c83;
     width: 20px;
@@ -88,7 +87,7 @@ header a {
     overflow: hidden;
 }
 
-/* Pink progress bar */
+
 #progressBar {
     background-color: #b97c83;
     height: 100%;
