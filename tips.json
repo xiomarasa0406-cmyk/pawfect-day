@@ -1,0 +1,62 @@
+[
+    {
+        "icon": "💧",
+        "title": "Hydration",
+        "tip": "Dogs need access to fresh, clean water throughout the day. Most healthy adult dogs need approximately one ounce of water per pound of body weight daily, although their needs may increase during hot weather or exercise. Wash their water bowl every day to prevent bacteria from building up. Dry gums, unusual tiredness, and sunken eyes may be signs of dehydration."
+    },
+    {
+        "icon": "🥣",
+        "title": "Nutrition and Feeding",
+        "tip": "Choose a complete and balanced dog food that matches your dog's age, size, and activity level. Most healthy adult dogs can eat two meals per day, while puppies usually require more frequent meals. Measure food portions to prevent overfeeding. When changing dog food, gradually introduce the new food over 7 to 10 days to reduce stomach problems."
+    },
+    {
+        "icon": "🎾",
+        "title": "Daily Exercise",
+        "tip": "Regular exercise helps maintain a healthy weight, strengthens muscles, and reduces boredom. Many adult dogs benefit from 30 to 60 minutes of daily activity, but exercise needs vary by breed, age, and health. Avoid intense exercise during extremely hot weather. Allow your dog to sniff during walks because this also provides mental stimulation."
+    },
+    {
+        "icon": "🛁",
+        "title": "Grooming and Hygiene",
+        "tip": "Regular brushing removes loose fur, prevents tangles, and allows you to check for fleas, ticks, or skin irritation. Bathing frequency depends on your dog's coat and skin condition. Always use shampoo designed for dogs because human shampoo can irritate their skin. Check their ears regularly for redness, unusual odors, or excessive discharge."
+    },
+    {
+        "icon": "🩺",
+        "title": "Preventive Health Care",
+        "tip": "Healthy adult dogs should generally visit their veterinarian at least once a year. Puppies, senior dogs, and dogs with medical conditions may need more frequent visits. Keep vaccinations and parasite prevention up to date. Monitor changes in appetite, energy, bathroom habits, and behavior because these can be early signs of illness."
+    },
+    {
+        "icon": "🦴",
+        "title": "Positive Training",
+        "tip": "Reward good behavior immediately using treats, praise, or toys. Keep training sessions short, around 5 to 10 minutes, to prevent frustration. Use consistent commands and practice regularly. Teaching commands such as sit, stay, leave it, and come can improve communication and help keep your dog safe."
+    },
+    {
+        "icon": "🧠",
+        "title": "Mental Stimulation",
+        "tip": "Dogs need mental exercise as well as physical exercise. Puzzle feeders, scent games, hide-and-seek, and learning new commands can help prevent boredom. Rotate toys regularly to keep activities interesting. Mental stimulation may also reduce unwanted behaviors such as excessive barking, chewing, and digging."
+    },
+    {
+        "icon": "🛏️",
+        "title": "Sleep and Comfort",
+        "tip": "Adult dogs commonly sleep around 12 to 14 hours per day, while puppies and senior dogs may need more rest. Provide a comfortable bed in a quiet area where your dog can relax without being disturbed. Wash bedding regularly to remove dirt, odors, and allergens. Sudden changes in sleeping habits may indicate discomfort or illness."
+    },
+    {
+        "icon": "🦷",
+        "title": "Dental Care",
+        "tip": "Brush your dog's teeth daily when possible using a dog toothbrush and dog-safe toothpaste. Never use human toothpaste because some ingredients can be harmful to dogs. Dental disease can cause pain, infection, and difficulty eating. Watch for persistent bad breath, bleeding gums, excessive drooling, or difficulty chewing."
+    },
+    {
+        "icon": "🐾",
+        "title": "Paw and Nail Care",
+        "tip": "Check your dog's paws after outdoor activities for cuts, thorns, irritation, or other injuries. Trim their nails regularly because overly long nails can cause discomfort and affect walking. Avoid cutting the sensitive quick inside the nail. During summer, avoid hot pavement, and during winter, clean their paws after exposure to road salt."
+    },
+    {
+        "icon": "⚠️",
+        "title": "Dangerous Foods",
+        "tip": "Never feed your dog chocolate, grapes, raisins, onions, garlic, alcohol, or products containing xylitol. These substances can cause serious poisoning. Avoid cooked bones because they may splinter and cause internal injuries. If your dog consumes something toxic, contact a veterinarian or animal poison control immediately. Do not induce vomiting unless instructed by a professional."
+    },
+    {
+        "icon": "🚑",
+        "title": "Emergency Warning Signs",
+        "tip": "Difficulty breathing, collapse, pale or blue gums, severe bleeding, repeated unsuccessful attempts to vomit, and a swollen abdomen can indicate a medical emergency. Contact an emergency veterinarian immediately if your dog experiences these symptoms. Keep your veterinarian's phone number and the location of your nearest emergency animal hospital easily accessible."
+    }
+]

@@ -1,36 +1,79 @@
-
 // Wait until the website finishes loading.
 $(document).ready(function () {
 
-    // Detect when a checkbox is checked or unchecked.
-    $(".activity").change(function () {
+    // Update the daily checklist progress.
+    function updateProgress() {
 
-        // Count all the activity checkboxes.
         let total = $(".activity").length;
-
-        // Count the completed activities.
         let completed = $(".activity:checked").length;
 
-        // Calculate the completion percentage.
-        let progress = (completed / total) * 100;
+        if (total === 0) return;
 
-        // Display the new percentage on the page.
+        let progress = Math.round((completed / total) * 100);
+
+        // Update the percentage, progress bar and task counter.
         $("#progressText").text(progress + "%");
-// Fill the progress bar based on completed activities.
-$("#progressBar").css("width", progress + "%");
-    }); // End the checkbox function.
+        $("#progressBar").css("width", progress + "%");
+        $("#taskCount").text(completed + " of " + total + " activities completed");
 
-    // Detect when the reset button is clicked.
+        // Display a message when all activities are completed.
+        if (progress === 100) {
+            $("#successMessage").text("🎉 Pawfect job! All activities completed!");
+        } else {
+            $("#successMessage").text("");
+        }
+        // Save daily checklist progress
+localStorage.setItem("careDate", new Date().toDateString());
+
+localStorage.setItem("careTasks", JSON.stringify(
+    $(".activity").map(function () {
+        return this.checked;
+    }).get()
+));
+    }
+
+    // Update progress when an activity is checked.
+    $(".activity").change(updateProgress);
+
+    // Reset all daily activities.
     $("#reset").click(function () {
-
-        // Uncheck all activity checkboxes.
         $(".activity").prop("checked", false);
+        updateProgress();
+    });
 
-        // Reset the displayed percentage to zero.
-        $("#progressText").text("0%");
-        // Empty the progress bar when the checklist is reset.
-$("#progressBar").css("width", "0%");
+// Restore today's checklist
+if (localStorage.getItem("careDate") === new Date().toDateString()) {
+    let tasks = JSON.parse(localStorage.getItem("careTasks") || "[]");
 
-    }); // End the reset function.
+    $(".activity").each(function (i) {
+        this.checked = tasks[i] || false;
+    });
+}
 
-}); // End the document ready function.
+// Display the saved progress.
+updateProgress();
+
+    // Homepage picture slideshow.
+    let current = 0;
+    let total = $(".slide").length;
+
+    if (total > 0) {
+
+        // Change the picture every five seconds.
+        setInterval(function () {
+
+            $(".slide").eq(current).hide();
+
+            current = current + 1;
+
+            // Return to the first picture.
+            if (current == total) {
+                current = 0;
+            }
+
+            $(".slide").eq(current).fadeIn(500);
+
+        }, 5000);
+    }
+
+});
